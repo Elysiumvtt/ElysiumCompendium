@@ -1,0 +1,165 @@
+{
+  "id": "elysium-compendium",
+  "title": "Elysium Compendium",
+  "description": "Content module for the Elysium ruleset on the BRP system. Provides compendium packs of weapons, armour, equipment, skills, professions, ancestries, mutations, superpowers, spells (Arcane and Divine), Sorcery essence abilities, Mysticism abilities, conditions, and critical wound tables. Pairs with the ElysiumBRP system fork and the Elysium rules module.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.360",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Elysium Project",
+      "flags": {}
+    }
+  ],
+  "esmodules": [],
+  "styles": [],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "system": ["brp"],
+  "relationships": {
+    "systems": [
+      {
+        "id": "brp",
+        "type": "system",
+        "compatibility": {
+          "minimum": "14.0.0",
+          "verified": "14.2.1"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "elysium",
+        "type": "module",
+        "reason": "Elysium rules module provides the mechanics this content was designed for."
+      }
+    ]
+  },
+  "packs": [
+    {
+      "label": "Elysium Ancestries",
+      "type": "Item",
+      "name": "ancestries",
+      "path": "packs/ancestries",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Mutations",
+      "type": "Item",
+      "name": "mutations",
+      "path": "packs/mutations",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Superpowers",
+      "type": "Item",
+      "name": "superpowers",
+      "path": "packs/superpowers",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Critical Tables",
+      "type": "RollTable",
+      "name": "elysium-critical-tables",
+      "path": "packs/critical-tables",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Weapons",
+      "type": "Item",
+      "name": "weapons",
+      "path": "packs/weapons",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Armour",
+      "type": "Item",
+      "name": "armour",
+      "path": "packs/armour",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Equipment",
+      "type": "Item",
+      "name": "equipment",
+      "path": "packs/equipment",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Skills",
+      "type": "Item",
+      "name": "skills",
+      "path": "packs/skills",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Professions",
+      "type": "Item",
+      "name": "professions",
+      "path": "packs/professions",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Arcane Spells",
+      "type": "Item",
+      "name": "spells-arcane",
+      "path": "packs/spells-arcane",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Divine Spells",
+      "type": "Item",
+      "name": "spells-divine",
+      "path": "packs/spells-divine",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Sorcery Abilities",
+      "type": "Item",
+      "name": "abilities-sorcery",
+      "path": "packs/abilities-sorcery",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Mysticism Abilities",
+      "type": "Item",
+      "name": "abilities-mysticism",
+      "path": "packs/abilities-mysticism",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Elysium Conditions",
+      "type": "Item",
+      "name": "conditions",
+      "path": "packs/conditions",
+      "system": "brp",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "url": "https://github.com/Elysiumvtt/ElysiumCompendium",
+  "manifest": "https://github.com/Elysiumvtt/ElysiumCompendium/releases/latest/download/module.json",
+  "download": "https://github.com/Elysiumvtt/ElysiumCompendium/releases/latest/download/module.zip",
+  "readme": "https://github.com/Elysiumvtt/ElysiumCompendium/blob/main/README.md",
+  "bugs": "https://github.com/Elysiumvtt/ElysiumCompendium/issues",
+  "changelog": "https://github.com/Elysiumvtt/ElysiumCompendium/blob/main/CHANGELOG.md"
+}
